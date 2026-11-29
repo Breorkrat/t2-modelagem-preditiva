@@ -1,0 +1,20 @@
+{
+    "Gradient Boosting": {
+        "max_iter": 500,
+        "learning_rate": 0.007008397180568807,
+        "max_depth": 6,
+        "min_samples_leaf": 98,
+        "l2_regularization": 4.764876983850925e-05
+    },
+    "Random Forest": {
+        "n_estimators": 200,
+        "max_depth": 7,
+        "min_samples_split": 3,
+        "min_samples_leaf": 15,
+        "max_features": null
+    },
+    "Logistic Regression": {
+        "C": 0.060913482832251745,
+        "penalty": "l1"
+    }
+}
